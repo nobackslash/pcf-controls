@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="0" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="2" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="AreaHierarchyPicker_Display_Key" xml:space="preserve"><value>Seletor Hierárquico de Área</value></data>
+  <data name="AreaHierarchyPicker_Desc_Key" xml:space="preserve"><value>Árvore de três níveis para escolher uma ou várias áreas. Grava a escolha como texto numa coluna de várias linhas.</value></data>
+
+  <data name="SelectionValue_Display_Key" xml:space="preserve"><value>Coluna que recebe a seleção</value></data>
+  <data name="SelectionValue_Desc_Key" xml:space="preserve"><value>Coluna de texto (várias linhas) onde os nomes das áreas escolhidas são gravados. Exemplo do valor: Dir. Comercial_GG Clientes Diretos|Dir. Operações</value></data>
+  <data name="SelectionIds_Display_Key" xml:space="preserve"><value>Coluna que recebe os IDs (recomendado)</value></data>
+  <data name="SelectionIds_Desc_Key" xml:space="preserve"><value>Coluna de texto (várias linhas) com os mesmos caminhos em GUID. Mantém a seleção correta quando uma área é renomeada ou muda de lugar. Não precisa aparecer no formulário.</value></data>
+
+  <data name="L1_Key" xml:space="preserve"><value>Tabela do 1º nível</value></data>
+  <data name="L1_Desc_Key" xml:space="preserve"><value>Nome lógico da tabela do topo da hierarquia, a que não tem pai. Exemplo: contoso_camponv1</value></data>
+  <data name="L2_Key" xml:space="preserve"><value>Tabela do 2º nível</value></data>
+  <data name="L2_Desc_Key" xml:space="preserve"><value>Nome lógico da tabela cujos registros apontam para o 1º nível. Exemplo: contoso_camponv2</value></data>
+  <data name="L3_Key" xml:space="preserve"><value>Tabela do 3º nível</value></data>
+  <data name="L3_Desc_Key" xml:space="preserve"><value>Nome lógico da tabela cujos registros apontam para o 2º nível. Exemplo: contoso_camponv3</value></data>
+
+  <data name="SelectionMode_Key" xml:space="preserve"><value>Modo de seleção</value></data>
+  <data name="SelectionMode_Desc_Key" xml:space="preserve"><value>Várias áreas: cada item tem uma caixa de seleção. Uma área: sem caixa, basta clicar no item.</value></data>
+  <data name="SelectionMode_Multiple_Key" xml:space="preserve"><value>Várias áreas</value></data>
+  <data name="SelectionMode_Single_Key" xml:space="preserve"><value>Uma área</value></data>
+  <data name="DialogTitle_Key" xml:space="preserve"><value>Título da janela de seleção</value></data>
+  <data name="DialogTitle_Desc_Key" xml:space="preserve"><value>Texto no topo da janela que abre ao clicar em Selecionar áreas. Exemplo: Área solicitante. Em branco, aparece Selecionar áreas.</value></data>
+
+  <data name="NameAttr_Key" xml:space="preserve"><value>Avançado: coluna de nome das áreas</value></data>
+  <data name="NameAttr_Desc_Key" xml:space="preserve"><value>Nome lógico da coluna com o nome exibido de cada área, igual nas três tabelas. Deixe em branco para usar prefixo_name (exemplo: contoso_name).</value></data>
+  <data name="L2Parent_Key" xml:space="preserve"><value>Avançado: lookup do 2º nível para o 1º</value></data>
+  <data name="L2Parent_Desc_Key" xml:space="preserve"><value>Nome lógico da coluna de pesquisa, na tabela do 2º nível, que aponta para o 1º. Exemplo: contoso_parente. Deixe em branco se ela tiver o mesmo nome da tabela do 1º nível.</value></data>
+  <data name="L3Parent_Key" xml:space="preserve"><value>Avançado: lookup do 3º nível para o 2º</value></data>
+  <data name="L3Parent_Desc_Key" xml:space="preserve"><value>Nome lógico da coluna de pesquisa, na tabela do 3º nível, que aponta para o 2º. Exemplo: contoso_parente. Deixe em branco se ela tiver o mesmo nome da tabela do 2º nível.</value></data>
+</root>

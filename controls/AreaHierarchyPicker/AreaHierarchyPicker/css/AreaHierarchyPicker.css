@@ -1,0 +1,153 @@
+.ahp-root {
+  font-family: "Segoe UI", "Segoe UI Web (West European)", sans-serif;
+  font-size: 14px;
+}
+
+.ahp-closed {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.ahp-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.ahp-summary__empty {
+  color: #605e5c;
+  font-style: italic;
+}
+
+.ahp-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 280px;
+  padding: 2px 4px 2px 8px;
+  border: 1px solid #edebe9;
+  border-radius: 12px;
+  background: #f3f2f1;
+}
+
+.ahp-chip__text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ahp-chip--orphan {
+  border-color: #d83b01;
+  background: #fed9cc;
+}
+
+.ahp-chip__icon {
+  color: #d83b01;
+}
+
+.ahp-chip--more {
+  padding-right: 8px;
+  font-weight: 600;
+}
+
+.ahp-chip__remove {
+  border: 0;
+  padding: 0 2px;
+  background: transparent;
+  cursor: pointer;
+  color: #605e5c;
+  line-height: 1;
+}
+
+.ahp-chip__remove:hover {
+  color: #201f1e;
+}
+
+.ahp-dialog__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ahp-search {
+  flex: 1 1 auto;
+}
+
+.ahp-tree {
+  max-height: 42vh;
+  min-height: 120px;
+  overflow-y: auto;
+  margin-top: 8px;
+  border: 1px solid #edebe9;
+  border-radius: 2px;
+  padding: 4px 0;
+}
+
+.ahp-tree__loading,
+.ahp-tree__empty {
+  padding: 12px;
+  color: #605e5c;
+}
+
+.ahp-node__row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+}
+
+.ahp-node__row:hover {
+  background: #f3f2f1;
+}
+
+.ahp-node__chevron {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+}
+
+.ahp-node__chevron--empty {
+  display: inline-block;
+}
+
+.ahp-checkbox--covered .ms-Checkbox-text {
+  color: #a19f9d;
+  font-style: italic;
+}
+
+/* Modo de uma área: a linha inteira é o alvo do clique, sem checkbox. */
+.ahp-node__select {
+  flex: 1 1 auto;
+  min-height: 28px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: #323130;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ahp-node__select:hover {
+  background: #edebe9;
+}
+
+.ahp-node__select:focus-visible {
+  outline: 2px solid #0078d4;
+  outline-offset: -2px;
+}
+
+.ahp-node__select--selected,
+.ahp-node__select--selected:hover {
+  background: #deecf9;
+  font-weight: 600;
+}
+
+.ahp-node__select:disabled {
+  color: #a19f9d;
+  cursor: default;
+}

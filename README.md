@@ -9,6 +9,7 @@ Cada controle é independente: tem a própria versão, solução e release.
 | Controle | O que faz | Tipo | Download |
 |---|---|---|---|
 | [ImageThumbnailGrid](controls/ImageThumbnailGrid) | Grade com miniaturas de uma coluna de Imagem do Dataverse | Dataset, model-driven | [Releases](../../releases?q=ImageThumbnailGrid) |
+| [AreaHierarchyPicker](controls/AreaHierarchyPicker) | Seletor em árvore de três níveis, gravado como texto | Campo, model-driven | [Releases](../../releases?q=AreaHierarchyPicker) |
 
 [![Grade com miniaturas, seleção e botões Novo e Excluir](controls/ImageThumbnailGrid/docs/screenshot.png)](controls/ImageThumbnailGrid)
 

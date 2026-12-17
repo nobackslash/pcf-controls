@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Nobackslash"
+           constructor="AreaHierarchyPicker"
+           version="1.0.0"
+           display-name-key="AreaHierarchyPicker_Display_Key"
+           description-key="AreaHierarchyPicker_Desc_Key"
+           control-type="virtual">
+
+    <!-- coluna legível: caminhos por nome -->
+    <property name="selectionValue"
+              display-name-key="SelectionValue_Display_Key"
+              description-key="SelectionValue_Desc_Key"
+              of-type="Multiple"
+              usage="bound"
+              required="true" />
+
+    <!-- coluna espelho: caminhos por GUID, fora do form -->
+    <property name="selectionIds"
+              display-name-key="SelectionIds_Display_Key"
+              description-key="SelectionIds_Desc_Key"
+              of-type="Multiple"
+              usage="bound"
+              required="false" />
+
+    <!-- configuração: nomes lógicos das três tabelas de taxonomia -->
+    <property name="level1Entity" display-name-key="L1_Key" description-key="L1_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="true" />
+    <property name="level2Entity" display-name-key="L2_Key" description-key="L2_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="true" />
+    <property name="level3Entity" display-name-key="L3_Key" description-key="L3_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="true" />
+
+    <!-- várias áreas (checkbox) ou uma área só (sem checkbox, clique na linha) -->
+    <property name="selectionMode" display-name-key="SelectionMode_Key" description-key="SelectionMode_Desc_Key"
+              of-type="Enum" usage="input" required="false" default-value="multiple">
+      <value name="multiple" display-name-key="SelectionMode_Multiple_Key">multiple</value>
+      <value name="single" display-name-key="SelectionMode_Single_Key">single</value>
+    </property>
+
+    <!-- título da janela de seleção; em branco usa um texto genérico -->
+    <property name="dialogTitle" display-name-key="DialogTitle_Key" description-key="DialogTitle_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="false" />
+
+    <!--
+      Overrides opcionais. Por padrão os nomes de coluna são derivados dos nomes lógicos das
+      tabelas, pela convenção da seção 2.2 da spec. Preencher só quando a coluna fugir dela.
+    -->
+    <property name="nameAttribute" display-name-key="NameAttr_Key" description-key="NameAttr_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="level2ParentAttribute" display-name-key="L2Parent_Key" description-key="L2Parent_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="level3ParentAttribute" display-name-key="L3Parent_Key" description-key="L3Parent_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="false" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/AreaHierarchyPicker.css" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="8.29.0" />
+      <resx path="strings/AreaHierarchyPicker.1046.resx" version="1.0.0" />
+      <!-- mesmos textos em pt-BR: sem este arquivo, usuário com idioma inglês vê as chaves cruas -->
+      <resx path="strings/AreaHierarchyPicker.1033.resx" version="1.0.0" />
+    </resources>
+
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>
