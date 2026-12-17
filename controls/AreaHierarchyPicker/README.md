@@ -2,6 +2,10 @@
 
 Seletor em árvore para uma hierarquia de três tabelas do Dataverse, como diretoria, gerência geral e gerência. Grava a escolha como texto numa coluna de várias linhas.
 
+![Janela de seleção com busca e árvore de áreas, com duas áreas marcadas](docs/screenshot.png)
+
+<sub>Dados fictícios.</sub>
+
 ## Recursos
 
 - Árvore de três níveis com busca sem acento e sem diferença de maiúsculas
