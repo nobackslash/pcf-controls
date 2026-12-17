@@ -4,7 +4,7 @@
   "description": "Grade com miniaturas de uma coluna de Imagem do Dataverse",
   "private": true,
   "scripts": {
-    "build": "pcf-scripts build --buildMode production",
+    "build": "pcf-scripts build",
     "start": "pcf-scripts start watch",
     "refreshTypes": "pcf-scripts refreshTypes",
     "test": "vitest run",
