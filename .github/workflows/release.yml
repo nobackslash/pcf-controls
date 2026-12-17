@@ -1,0 +1,57 @@
+name: Release
+
+on:
+  push:
+    tags: ["*-v[0-9]+.[0-9]+.[0-9]+"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Confere a tag com as versões do controle
+        run: |
+          control="${GITHUB_REF_NAME%-v*}"
+          version="${GITHUB_REF_NAME##*-v}"
+          dir="controls/$control"
+          grep -q " version=\"$version\"" "$dir/$control/ControlManifest.Input.xml"
+          grep -q "\"version\": \"$version\"" "$dir/package.json"
+          grep -q "<Version>$version.0</Version>" "$dir/solution/src/Other/Solution.xml"
+          awk -v v="## $version" '$0==v{f=1;next} /^## /{f=0} f' "$dir/CHANGELOG.md" > notes.md
+          grep -q '[^[:space:]]' notes.md
+          echo "CONTROL=$control" >> "$GITHUB_ENV"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Testa e gera as soluções
+        working-directory: controls/${{ env.CONTROL }}
+        run: |
+          npm ci
+          npm run typecheck
+          npm run lint
+          npm test
+          npm run solution
+
+      - name: Publica a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          out="controls/$CONTROL/solution/bin/Release"
+          ls -la "$out"
+          mkdir dist
+          cp "$out/${CONTROL}Solution.zip" "dist/${CONTROL}_${VERSION}.zip"
+          cp "$out/${CONTROL}Solution_managed.zip" "dist/${CONTROL}_${VERSION}_managed.zip"
+          gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$CONTROL $VERSION" --notes-file notes.md

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Nobackslash" constructor="ImageThumbnailGrid" version="1.0.0" display-name-key="Image Thumbnail Grid" description-key="Grade com miniaturas de uma coluna de Imagem nativa do Dataverse para aplicativos model-driven" control-type="virtual">
+    <external-service-usage enabled="false" />
+    <property name="imageColumn" display-name-key="Coluna de imagem (nome lógico)" description-key="Nome lógico da coluna do tipo Imagem exibida como miniatura" of-type="SingleLine.Text" usage="input" required="true" />
+    <property name="thumbnailSize" display-name-key="Tamanho da miniatura (px)" description-key="Largura e altura da miniatura em pixels" of-type="Whole.None" usage="input" required="false" default-value="48" />
+    <property name="thumbnailMargin" display-name-key="Margem da miniatura (px)" description-key="Espaçamento em pixels ao redor da miniatura" of-type="Whole.None" usage="input" required="false" default-value="4" />
+    <property name="imageShape" display-name-key="Formato da miniatura" description-key="Contorno da miniatura" of-type="Enum" usage="input" required="false" default-value="rounded">
+      <value name="rounded" display-name-key="Quadrada arredondada">rounded</value>
+      <value name="round" display-name-key="Circular">round</value>
+      <value name="square" display-name-key="Quadrada">square</value>
+    </property>
+    <property name="parentLookupColumn" display-name-key="Coluna de pesquisa do pai (nome lógico)" description-key="Nome lógico do lookup no registro filho que aponta para o registro do formulário (ex.: contoso_projetoid)" of-type="SingleLine.Text" usage="input" required="false" />
+    <data-set name="records" display-name-key="Registros" />
+    <resources>
+      <code path="index.ts" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+    </resources>
+    <feature-usage>
+      <uses-feature name="Utility" required="true" />
+      <uses-feature name="WebAPI" required="true" />
+      <uses-feature name="Navigation" required="true" />
+    </feature-usage>
+  </control>
+</manifest>
