@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Nobackslash"
+           constructor="GroupedItemPicker"
+           version="1.0.0"
+           display-name-key="GroupedItemPicker_Display_Key"
+           description-key="GroupedItemPicker_Desc_Key"
+           control-type="virtual">
+
+    <!--
+      Coluna de texto do registro (ex.: projeto) que recebe um resumo legível da escolha.
+      A escolha em si fica gravada na relação N:N; este texto serve para exibição e views.
+    -->
+    <type-group name="text">
+      <type>SingleLine.Text</type>
+      <type>Multiple</type>
+    </type-group>
+    <property name="summaryValue"
+              display-name-key="SummaryValue_Display_Key"
+              description-key="SummaryValue_Desc_Key"
+              of-type-group="text"
+              usage="bound"
+              required="true" />
+
+    <!-- tabelas do cadastro e a relação N:N entre o registro do formulário e o item -->
+    <property name="groupEntity" display-name-key="GroupEntity_Key" description-key="GroupEntity_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="true" />
+    <property name="itemEntity" display-name-key="ItemEntity_Key" description-key="ItemEntity_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="true" />
+    <property name="relationshipName" display-name-key="Relationship_Key" description-key="Relationship_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="true" />
+
+    <!-- um grupo por registro, ou itens de vários grupos -->
+    <property name="groupMode" display-name-key="GroupMode_Key" description-key="GroupMode_Desc_Key"
+              of-type="Enum" usage="input" required="false" default-value="single">
+      <value name="single" display-name-key="GroupMode_Single_Key">single</value>
+      <value name="multiple" display-name-key="GroupMode_Multiple_Key">multiple</value>
+    </property>
+
+    <property name="dialogTitle" display-name-key="DialogTitle_Key" description-key="DialogTitle_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="false" />
+
+    <!-- avançado: lookup do item para o grupo, quando não tem o nome da tabela do grupo -->
+    <property name="groupLookup" display-name-key="GroupLookup_Key" description-key="GroupLookup_Desc_Key"
+              of-type="SingleLine.Text" usage="input" required="false" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/GroupedItemPicker.css" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="8.29.0" />
+      <resx path="strings/GroupedItemPicker.1046.resx" version="1.0.0" />
+      <resx path="strings/GroupedItemPicker.1033.resx" version="1.0.0" />
+    </resources>
+
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+      <uses-feature name="Utility" required="true" />
+    </feature-usage>
+  </control>
+</manifest>

@@ -37,6 +37,14 @@ Seletor em árvore de três níveis, como diretoria, gerência geral e gerência
 
 [Documentação](controls/AreaHierarchyPicker) · [Download](../../releases?q=AreaHierarchyPicker)
 
+### Grouped Item Picker
+
+Seletor de um grupo e de vários itens dele, como um fabricante e os produtos dele, gravado numa relação N:N.
+
+[![Janela de seleção com um grupo escolhido, a lista de itens dele e dois itens marcados](controls/GroupedItemPicker/docs/screenshot.png)](controls/GroupedItemPicker)
+
+[Documentação](controls/GroupedItemPicker) · [Download](../../releases?q=GroupedItemPicker)
+
 ## Desenvolvimento
 
 Requer Node.js 22 e .NET SDK 8. Os comandos rodam na pasta do componente:

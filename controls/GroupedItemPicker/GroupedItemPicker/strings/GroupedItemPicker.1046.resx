@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="0" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="2" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+
+  <data name="GroupedItemPicker_Display_Key" xml:space="preserve"><value>Seletor de Grupo e Itens</value></data>
+  <data name="GroupedItemPicker_Desc_Key" xml:space="preserve"><value>Escolha de um grupo e de vários itens dele. Grava a escolha numa relação N:N e um resumo em texto na coluna do formulário.</value></data>
+
+  <data name="SummaryValue_Display_Key" xml:space="preserve"><value>Coluna de resumo</value></data>
+  <data name="SummaryValue_Desc_Key" xml:space="preserve"><value>Coluna de texto que recebe um resumo da escolha, como Grupo: Item 1, Item 2. A escolha em si fica na relação N:N.</value></data>
+
+  <data name="GroupEntity_Key" xml:space="preserve"><value>Tabela do grupo</value></data>
+  <data name="GroupEntity_Desc_Key" xml:space="preserve"><value>Nome lógico da tabela de grupos. Exemplo: contoso_grupo</value></data>
+  <data name="ItemEntity_Key" xml:space="preserve"><value>Tabela do item</value></data>
+  <data name="ItemEntity_Desc_Key" xml:space="preserve"><value>Nome lógico da tabela de itens, que tem um lookup para o grupo. Exemplo: contoso_item</value></data>
+  <data name="Relationship_Key" xml:space="preserve"><value>Relação N:N com o item</value></data>
+  <data name="Relationship_Desc_Key" xml:space="preserve"><value>Nome da relação muitos-para-muitos entre a tabela deste formulário e a tabela do item. Exemplo: contoso_projeto_contoso_item</value></data>
+
+  <data name="GroupMode_Key" xml:space="preserve"><value>Grupos por registro</value></data>
+  <data name="GroupMode_Desc_Key" xml:space="preserve"><value>Um grupo: os itens escolhidos são todos do mesmo grupo, e trocar de grupo pede confirmação. Vários grupos: dá para escolher itens de mais de um.</value></data>
+  <data name="GroupMode_Single_Key" xml:space="preserve"><value>Um grupo</value></data>
+  <data name="GroupMode_Multiple_Key" xml:space="preserve"><value>Vários grupos</value></data>
+  <data name="DialogTitle_Key" xml:space="preserve"><value>Título do botão e da janela</value></data>
+  <data name="DialogTitle_Desc_Key" xml:space="preserve"><value>Texto do botão e do topo da janela. Em branco, aparece Selecionar itens.</value></data>
+
+  <data name="GroupLookup_Key" xml:space="preserve"><value>Avançado: lookup do item para o grupo</value></data>
+  <data name="GroupLookup_Desc_Key" xml:space="preserve"><value>Nome lógico da coluna de pesquisa, na tabela do item, que aponta para o grupo. Deixe em branco se ela tiver o mesmo nome da tabela do grupo.</value></data>
+</root>

@@ -1,0 +1,129 @@
+.gip-root {
+  font-family: "Segoe UI", "Segoe UI Web (West European)", sans-serif;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gip-closed {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.gip-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gip-summary__empty {
+  color: #605e5c;
+  font-style: italic;
+}
+
+.gip-summary__loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #605e5c;
+}
+
+.gip-group__title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.gip-tag {
+  padding: 0 6px;
+  border-radius: 8px;
+  background: #fed9cc;
+  color: #a4262c;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.gip-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.gip-chip {
+  max-width: 280px;
+  padding: 2px 8px;
+  border: 1px solid #edebe9;
+  border-radius: 12px;
+  background: #f3f2f1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gip-chip--inactive {
+  border-color: #d83b01;
+  background: #fed9cc;
+}
+
+.gip-confirm {
+  margin-top: 8px;
+}
+
+.gip-confirm .ms-Button {
+  margin-left: 4px;
+}
+
+.gip-items {
+  margin-top: 12px;
+}
+
+.gip-items__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.gip-search {
+  flex: 1 1 auto;
+}
+
+.gip-list {
+  max-height: 40vh;
+  min-height: 120px;
+  overflow-y: auto;
+  margin-top: 8px;
+  padding: 4px 8px;
+  border: 1px solid #edebe9;
+  border-radius: 2px;
+}
+
+.gip-item {
+  padding: 6px 0;
+}
+
+.gip-list__empty,
+.gip-list__loading {
+  padding: 12px 4px;
+  color: #605e5c;
+}
+
+/* O rodapé do Fluent usa font-size 0 entre os botões: o contador precisa do tamanho de volta. */
+.gip-footer__count {
+  font-size: 14px;
+  color: #605e5c;
+}
+
+.gip-dialog .ms-Dialog-actionsRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gip-dialog .ms-Dialog-action:first-child {
+  margin-right: auto;
+}
